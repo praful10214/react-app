@@ -1,0 +1,15 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  background-color: lightgray;
+  padding: 20px;
+}
+
+.grid-container div {
+  background-color: tomato;
+  color: white;
+  text-align: center;
+  font-size: 30px;
+  padding: 20px;
+}

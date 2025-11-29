@@ -1,0 +1,88 @@
+*{
+    padding: 0%;
+    margin: 0%;
+
+}
+
+body{
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav{
+    background-color: black;
+    /* //box-shadow: 3px 3px 5px rgba(red, green, blue, alpha); */
+    color: white;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4rem ;
+
+}
+
+.nav-opt{
+    display: flex;
+}
+
+ul li{
+    margin-left: 20px;
+    list-style: none; 
+}
+
+ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+ul li a:hover{
+    color: aqua;
+    transition: 0.3s;
+}
+
+
+/* ----------Responsive Part---------- */
+
+@media(max-width: 768px){
+    nav{
+        padding: 0 2rem;
+    }
+
+    ul li{
+        margin-left: 10px;
+    }
+}
+
+/* For mobile screen 
+
+@media(max-width: 600px){
+    nav{
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+        padding: 1rem 2rem;
+    }
+
+    .nav-opt{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    ul{
+        width: 100%;
+    }
+
+    ul li{
+        margin: 10px 0;
+    }
+
+    ul li a{
+        display: block;
+        width: 100%;
+    }
+} */

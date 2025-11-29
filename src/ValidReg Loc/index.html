@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Form Validation + LocalStorage CRUD</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h2>Register User (Validation + LocalStorage)</h2>
+
+    <form id="userForm" novalidate>
+      <input type="hidden" id="editIndex" value="-1" />
+
+      <label for="name">Full name</label>
+      <input id="name" name="name" placeholder="John Doe" />
+      <div id="errName" class="error"></div>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" placeholder="example@domain.com" />
+      <div id="errEmail" class="error"></div>
+
+      <label for="phone">Phone (10 digits)</label>
+      <input id="phone" name="phone" placeholder="9876543210" />
+      <div id="errPhone" class="error"></div>
+
+      <label for="password">Password (min 8, 1 uppercase, 1 number)</label>
+      <input id="password" name="password" type="password" placeholder="Password123" />
+      <div id="errPassword" class="error"></div>
+
+      <div class="form-buttons">
+        <button id="submitBtn" type="submit">Save</button>
+        <button id="resetBtn" type="button">Reset</button>
+        <span class="muted">Data is saved in localStorage</span>
+      </div>
+    </form>
+
+    <h3>Saved Users</h3>
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

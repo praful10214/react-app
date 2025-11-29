@@ -1,0 +1,24 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f4f4f9;
+    }
+    input, button {
+      padding: 10px;
+      margin: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 7px;
+      text-align: left;
+    }
+    /* th {
+      background: #eee;
+    } */
+ 

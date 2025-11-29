@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex-container{
+    display: flex;
+    padding: 10px;
+    background-color: moccasin;
+
+}
+
+.flex-container div{
+    background-color: red;
+    margin: 100px;
+    padding: 20px;
+    font-size: 30px; 
+    height: 90px ;
+    /* overflow: auto; */
+     flex-direction: row;
+    justify-content: right;    
+    gap: 540px;
+}
+
+/* Specific Colour for items  */
+
+.flex-container div:nth-child(1){
+    background-color: pink;
+}
+
+.flex-container div:nth-child(3){
+    background-color: grey;
+}
+
+

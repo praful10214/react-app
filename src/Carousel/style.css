@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.texts {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 24px;
+  margin: 50px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.carousel {
+  position: relative;
+  width: 700px;
+  overflow: hidden;
+  margin: 50px auto;
+  border-radius: 64px;
+}
+
+.carousel-track {
+  display: flex;
+}
+
+.slide {
+  min-width: 100%;
+}
+
+.slide img {
+  width: 100%;
+  display: block;
+}
+
+/* Buttons */
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  border: none;
+  padding: 12px 16px;
+  cursor: pointer;
+  border-radius: 70%;
+  font-size: 24px;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Count Example</title>
+</head>
+<body>
+  <h2>Click Counter Example</h2>
+
+  <p>Count: <span id="countValue">0</span></p>
+  <button id="countBtn">Click Me</button>
+
+  <script>
+    // Step 1: Define a variable to store count
+    let count = 0;
+
+    // Step 2: Get button and text elements by ID
+    const button = document.getElementById("countBtn");
+    const countText = document.getElementById("countValue");
+
+    // Step 3: Add event listener to button
+    button.addEventListener("click", function() {
+      // Step 4: Increase count value
+      count = count + 1;
+
+      // Step 5: Update the content
+      countText.textContent = count;
+    });
+  </script>
+</body>
+</html>

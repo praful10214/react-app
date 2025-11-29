@@ -1,0 +1,93 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base */
+body {
+  font-family: "Oswald", sans-serif;
+}
+
+/* Navbar styling */
+nav {
+  background-color: black;
+  color: white;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4rem;
+  position: relative;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Navigation links */
+.nav-opt {
+  display: flex;
+}
+
+ul li {
+  list-style: none;
+  margin-left: 20px;
+}
+
+ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  color: aqua;
+  transition: 0.3s;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* Hidden checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* ---------- Responsive Part ---------- */
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-opt {
+    display: none;
+    position: absolute;
+    top: 4rem;
+    right: 0;
+    width: 100%;
+    background-color: black;
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem 0;
+  }
+
+  /* When checkbox is checked, show menu */
+  #menu-toggle:checked + .menu-icon + .nav-opt {
+    display: flex;
+  }
+
+  ul li {
+    margin: 10px 0;
+  }
+
+  nav {
+    padding: 0 2rem;
+  }
+}
